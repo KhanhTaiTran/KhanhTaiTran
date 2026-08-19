@@ -1,23 +1,21 @@
-### Hi there 👋
-- 🌱 I’m currently learning how to make a web app
-- ⚡ Fun fact:
-                Have you ever thought of where oxygen comes from? Most of us believe that we get oxygen from trees but you might not know that
-                more than half of the earth’s oxygen that we breathe comes from oceans.
-                Various scientists estimate that 50%-80% of the earth’s oxygen is produced by the oceans. The majority of this production is
-                from plant-based marine organisms. Oceanic plankton, algae, seaweed,and some bacteria can photosynthesize & produce more than
-                half of the world’s oxygen.
+# Hi, I'm Khánh Tài 👋
 
-<!--
-**KhanhTaiTran/KhanhTaiTran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Technology Student  
+🤖 Interested in AI, Computer Vision & Multimodal Retrieval  
+💻 Building practical software and AI-powered applications
 
-Here are some ideas to get you started:
+### Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**AI / ML:** Python, PyTorch, YOLO, OpenCV, EasyOCR  
+**Web:** FastAPI, Flask, JavaScript  
+**Database:** PostgreSQL, MongoDB, MySQL  
+**Tools:** Docker, Git, Linux
+
+### Current Focus
+
+🔍 Multimodal & Cross-Modal Retrieval  
+🧩 Matryoshka Representation Learning  
+👁️ Computer Vision Applications  
+🌐 AI-powered Web Applications
+
+> Always learning, building, and experimenting.
